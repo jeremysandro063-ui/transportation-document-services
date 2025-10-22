@@ -1,1 +1,3 @@
 # Transportation Document Services
+
+Compliance platform for transportation document service providers managing carrier regulatory requirements. Registers carriers with DOT numbers and active status tracking. Processes permits across multiple jurisdictions with expiration monitoring and renewal capabilities. Tracks driver and vehicle credentials with verification workflows to ensure authenticity. Submits regulatory filings to various jurisdictions and manages approval workflows. Maintains comprehensive document management with expiration dates and verification status. Includes a permit validity checker that compares current block height against expiration dates to determine active status in real-time.
